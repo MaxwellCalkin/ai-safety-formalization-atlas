@@ -30,6 +30,7 @@ AISafetyAtlas.Examples.Conjectures.MAIS.O33
 AISafetyAtlas.Examples.Conjectures.MAIS.O38
 AISafetyAtlas.Examples.Conjectures.MAIS.O38Candidate
 AISafetyAtlas.Examples.Conjectures.MAIS.O47Matrix
+AISafetyAtlas.Examples.Conjectures.MAIS.O47Checks
 AISafetyAtlas.Examples.Conjectures.O34Fiber
 AISafetyAtlas.Conjectures.StochasticComplexity
 AISafetyAtlas.Causal.Decision
