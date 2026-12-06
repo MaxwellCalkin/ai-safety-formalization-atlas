@@ -33,6 +33,7 @@ AISafetyAtlas.Examples.Conjectures.MAIS.O47Matrix
 AISafetyAtlas.Examples.Conjectures.MAIS.O47Checks
 AISafetyAtlas.Examples.Conjectures.MAIS.O47Lift
 AISafetyAtlas.Examples.Conjectures.MAIS.O47LowerBound
+AISafetyAtlas.Examples.Conjectures.MAIS.O47Attain
 AISafetyAtlas.Examples.Conjectures.O34Fiber
 AISafetyAtlas.Conjectures.StochasticComplexity
 AISafetyAtlas.Causal.Decision
