@@ -36,6 +36,7 @@ AISafetyAtlas.Examples.Conjectures.MAIS.O47LowerBound
 AISafetyAtlas.Examples.Conjectures.MAIS.O47Attain
 AISafetyAtlas.Examples.Conjectures.MAIS.O47Invariance
 AISafetyAtlas.Examples.Conjectures.MAIS.O47ColumnFlip
+AISafetyAtlas.Examples.Conjectures.MAIS.O47Orbit
 AISafetyAtlas.Examples.Conjectures.O34Fiber
 AISafetyAtlas.Conjectures.StochasticComplexity
 AISafetyAtlas.Causal.Decision
